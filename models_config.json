@@ -1,0 +1,75 @@
+{
+  "selected_model": "nemotron-nano",
+  "models": [
+    {
+      "id": "nvidia-glm4",
+      "name": "GLM 4.7 (NVIDIA)",
+      "provider": "NVIDIA",
+      "type": "text",
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "api_key": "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",
+      "model_id": "z-ai/glm4.7",
+      "max_tokens": 16384,
+      "extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": true,
+          "clear_thinking": false
+        }
+      }
+    },
+    {
+      "id": "flux-2-klein",
+      "name": "Flux.2 Klein (Image Gen)",
+      "provider": "NVIDIA",
+      "type": "image",
+      "base_url": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux.2-klein-4b",
+      "api_key": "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",
+      "model_id": "flux.2-klein-4b",
+      "max_tokens": 0,
+      "extra_body": {}
+    },
+    {
+      "id": "moonshot-kimi",
+      "name": "Kimi 2.5 (Vision)",
+      "provider": "Moonshot",
+      "type": "text",
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "api_key": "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",
+      "model_id": "moonshotai/kimi-k2.5",
+      "max_tokens": 16384,
+      "extra_body": {
+        "chat_template_kwargs": {
+          "thinking": true
+        }
+      }
+    },
+    {
+      "id": "nemotron-nano",
+      "name": "Nemotron Nano 12B VL (Video & Vision)",
+      "provider": "NVIDIA",
+      "type": "text",
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "api_key": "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",
+      "model_id": "nvidia/nemotron-nano-12b-v2-vl",
+      "max_tokens": 4096,
+      "extra_body": {}
+    },
+    {
+      "id": "gemma-4-31b-it",
+      "name": "Gemma 4 31B IT",
+      "provider": "Google",
+      "type": "text",
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "api_key": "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",
+      "model_id": "google/gemma-4-31b-it",
+      "max_tokens": 16384,
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        }
+      }
+    }
+  ]
+}
